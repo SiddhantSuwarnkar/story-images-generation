@@ -1,0 +1,20 @@
+# Python environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv
+
+# ChromaDB local storage
+chroma_db/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+
+# OS Files
+.DS_Store
+Thumbs.db
